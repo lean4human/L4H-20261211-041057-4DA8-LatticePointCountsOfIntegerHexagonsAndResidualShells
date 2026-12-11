@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-041057-4DA8-LatticePointCountsOfIntegerHexagonsAndResidualShells",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "For integers $p,q\\ge0$ let $\\mathcal H(p,q)=\\{(i,j)\\in\\mathbb Z^2:-q\\le i,j,i+j\\le p\\}$ and $R_{p,q}(i,j)=\\max\\{0,i-p,j-p,i+j-p,-q-i,-q-j,-q-i-j\\}$. Let $C(p,q)=(p^2+4pq+q^2+3p+3q+2)/2$. Then $|\\mathcal H(p,q)|=C(p,q)$, the number of points with $R_{p,q}=0$ is $C(p,q)$, and for every $r\\ge1$ the number of points with $R_{p,q}=r$ is $3(p+q)+6r$.",
+          "title": "Lattice-point counts of integer hexagons and residual shells",
+          "value": "These counts give the per-layer sphere contributions in the layer sum for the tea graph, the tcd graph and every orientation.\n\nThe hexagon count comes from summing row by row. The residual is at most a given bound exactly on the hexagon whose two parameters are each enlarged by that bound, so the shell count follows by differencing the hexagon counts."
+        },
+        "zh": {
+          "statement": "对整数 $p,q\\ge0$,令 $\\mathcal H(p,q)=\\{(i,j)\\in\\mathbb Z^2:-q\\le i,j,i+j\\le p\\}$,$R_{p,q}(i,j)=\\max\\{0,i-p,j-p,i+j-p,-q-i,-q-j,-q-i-j\\}$,$C(p,q)=(p^2+4pq+q^2+3p+3q+2)/2$。则 $|\\mathcal H(p,q)|=C(p,q)$,满足 $R_{p,q}=0$ 的点数为 $C(p,q)$,且对每个 $r\\ge1$,满足 $R_{p,q}=r$ 的点数为 $3(p+q)+6r$。",
+          "title": "整点六边形与剩余壳层的格点计数",
+          "value": "这些计数给出 tea 图、tcd 图及任意取向情形下逐层求和中每层的球面贡献。\n\n六边形的点数通过逐行求和得到。剩余不超过给定界的点恰好构成两个参数各增大该界后的六边形，因此壳层点数由六边形点数作差得出。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 164–169, 103",
+        "path": "README.md",
+        "prior_credit": "Proved by Haobo Ma and Wenlin Zhang. The paper states no prior result for it.",
+        "revision": "92e58d1bf74286ac8a731ce771c24e26b5942079",
+        "sha256": "a7e61c1ca3ed53bc80ffe4be2d7fbec5a146c2ab2c62ee9b402ae2d5c0c9e450"
+      },
+      "state": "preparing",
+      "target_digest": "1e8c9c14e15c2da6aa9ac524e34b192647922cfaa7e5aeb9fe52711b7a9cc67e"
+    }
+  }
 }
