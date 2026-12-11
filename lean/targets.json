@@ -24,6 +24,30 @@
           "value": "这些计数给出 tea 图、tcd 图及任意取向情形下逐层求和中每层的球面贡献。\n\n六边形的点数通过逐行求和得到。剩余不超过给定界的点恰好构成两个参数各增大该界后的六边形，因此壳层点数由六边形点数作差得出。"
         }
       },
+      "review": {
+        "boundary_cases": "$p=q=0$: $\\mathcal H(0,0)=\\{0\\}$, $C=1$. $r=0$ handled separately from $r\\ge1$.",
+        "correspondence": {
+          "conclusion": "$|\\mathcal H(p,q)|=C(p,q)$; $\\#\\{z: R_{p,q}(z)=0\\}=C(p,q)$; $\\#\\{z:R_{p,q}(z)=r\\}=3(p+q)+6r$ for $r\\ge1$.",
+          "correspondence": "hexagon p q encodes {-q ≤ i, j, i+j ≤ p} with all six inequalities. C(p,q) is computed in ℚ, so there is no ℕ-division pitfall. The three conclusions match the lemma: |H| = C, #{R=0} = C, and #{R=r} = 3(p+q)+6r for r≥1, all over p,q ∈ ℕ as in 'For p,q≥0'. ncard would return 0 on an infinite set, but these sets are finite and the asserted values are positive, so the encoding cannot be satisfied vacuously.",
+          "definitions": "$\\mathcal H(p,q)=\\{(i,j)\\in\\mathbb Z^2:-q\\le i,j,i+j\\le p\\}$ (each of $i$, $j$, $i+j$ between $-q$ and $p$). Residual $R_{p,q}(i,j)=\\max\\{0,i-p,j-p,i+j-p,-q-i,-q-j,-q-i-j\\}$. $C(p,q)=(p^2+4pq+q^2+3p+3q+2)/2$.",
+          "hypotheses": "$p,q\\ge 0$ integers.",
+          "reviewer": "site-review-aB-0dLPdd7YO0heYJwJxygSWXcix32OKJDcOnQW9VdQ",
+          "scope": "Original curated target direct-076b706a6a8d9cf39c4cb685 / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "For integers $p,q\\ge0$ let $\\mathcal H(p,q)=\\{(i,j)\\in\\mathbb Z^2:-q\\le i,j,i+j\\le p\\}$ and $R_{p,q}(i,j)=\\max\\{0,i-p,j-p,i+j-p,-q-i,-q-j,-q-i-j\\}$. Let $C(p,q)=(p^2+4pq+q^2+3p+3q+2)/2$. Then $|\\mathcal H(p,q)|=C(p,q)$, the number of points with $R_{p,q}=0$ is $C(p,q)$, and for every $r\\ge1$ the number of points with $R_{p,q}=r$ is $3(p+q)+6r$."
+        },
+        "dependencies": "Row-by-row summation; residual at most $r$ exactly on $\\mathcal H(p+r,q+r)$.",
+        "domains": "$p,q,r\\in\\mathbb N$; points in $\\mathbb Z^2$.",
+        "evidence": {
+          "audit_sha256": "132a58f79169bb2e750f8de72928ba17367f8c8fa1e83a244aaaa2b386a05026",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ba6efdc46c1d1fe953ba03d07c5f1245ecad1bca1dc264b225b2186be47fcfb5"
+        },
+        "nonvacuity": "E.g. $p=q=0,r=1$: six neighbours of the origin, $3\\cdot0+6=6$.",
+        "preparer": "site-publication-92e58d1bf74286ac8a731ce771c24e26b5942079",
+        "reviewer": "site-review-aB-0dLPdd7YO0heYJwJxygSWXcix32OKJDcOnQW9VdQ",
+        "source_sha256": "a7e61c1ca3ed53bc80ffe4be2d7fbec5a146c2ab2c62ee9b402ae2d5c0c9e450",
+        "target_digest": "1e8c9c14e15c2da6aa9ac524e34b192647922cfaa7e5aeb9fe52711b7a9cc67e"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "92e58d1bf74286ac8a731ce771c24e26b5942079",
         "sha256": "a7e61c1ca3ed53bc80ffe4be2d7fbec5a146c2ab2c62ee9b402ae2d5c0c9e450"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "1e8c9c14e15c2da6aa9ac524e34b192647922cfaa7e5aeb9fe52711b7a9cc67e"
     }
   }
